@@ -1,0 +1,7 @@
+Feature Set,Model,Accuracy,Macro F1,Macro Precision,Macro Recall
+Baseline,Decision Tree,0.9888,0.7559,0.7209,0.8315
+Baseline,Random Forest,0.9903,0.7821,0.7857,0.8256
+Network Only,Decision Tree,0.95,0.1385,0.1275,0.244
+Network Only,Random Forest,0.95,0.1385,0.1275,0.244
+Merged,Decision Tree,0.989,0.7574,0.7228,0.8331
+Merged,Random Forest,0.9905,0.7823,0.7843,0.828
